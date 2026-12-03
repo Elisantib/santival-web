@@ -188,7 +188,7 @@ if (formulario) {
     } catch {
       mostrarModal(
         "No pudimos enviar tu mensaje",
-        "Inténtalo de nuevo en unos minutos o escríbenos directo por WhatsApp al +56 9 3386 1293."
+        "Inténtalo de nuevo en unos minutos o escríbenos directo por WhatsApp al +56 9 6662 6651."
       );
     } finally {
       botonEnviar.disabled = false;
